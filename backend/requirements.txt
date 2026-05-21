@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+pymongo[srv]
+numpy
+sentence-transformers
+huggingface_hub
+faster-whisper
+whisperx
+
+# Optional (only needed for local LLM mode)
+transformers
+torch

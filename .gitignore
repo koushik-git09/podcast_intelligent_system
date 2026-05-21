@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+backend/.env
+
+# Local audio / uploads
+backend/uploads/
+
+# Node
+frontend/node_modules/
+frontend/build/
